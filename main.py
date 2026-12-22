@@ -1,12 +1,13 @@
 import os
 
-ENTRY = """Twist: a two-rest 10ml rollerball - soak base+heart first, add bright top last so it stays fresh.
-Carrier: 8.5ml jojoba or fractionated coconut.
-Base, day 0: musk 6 drops, vanilla 5, cedar 4, blackberry 3; swirl into carrier.
-Heart, day 0: jasmine 8, lily-of-the-valley 5, tuberose 4, freesia 4, rose 5, orchid 3, plum 3, violet 3; add to base, cap, rest dark 7 days, shake daily.
-Top, day 7: pear 6, melon 4, magnolia 4, peach 4, mandarin 5, bergamot 5; add last, top up carrier to shoulder, rest another 7 days dark (14 total), shaking daily.
-Use cosmetic fragrance oils only, not any proprietary formula; drops as written keep balance - floral heart leads, fruit sparkles, warm base lasts.
-Patch test: one swipe inside elbow, wait 24h; stop if red/itchy. Label date; use within 6 months. Roll on pulse points, one pass each; reapply after 4-6 hours."""
+ENTRY = """Golden Two-Rest J'adore-Inspired for beginners, 10 g bottle (18.4% perfume oils, rest perfumer's alcohol)
+Base: musk 0.18 g, vanilla 0.10 g, cedar 0.06 g, blackberry 0.04 g.
+Heart: jasmine 0.22 g, lily-of-the-valley 0.14 g, tuberose 0.12 g, freesia 0.10 g, rose 0.10 g, plum 0.08 g, orchid 0.06 g, violet 0.04 g.
+Top: bergamot 0.12 g, pear 0.12 g, magnolia 0.10 g, mandarin 0.10 g, melon 0.08 g, peach 0.08 g.
+Alcohol: 8.16 g perfumer's alcohol.
+Mix the base into half the alcohol and rest it 24 hours, then stir in the heart oils one by one. Add the top notes last with the remaining alcohol, cap the bottle, and shake for 30 seconds.
+Macerate 14 days in a dark cupboard, shaking daily for the first week; sniff on paper at day 7 and add 0.02 g bergamot only if it smells too sweet. Patch-test one drop inside the elbow and wait 24 hours; do not use on broken skin or near flame.
+"""
 
 
 def main():
@@ -15,7 +16,6 @@ def main():
     target = os.path.join(out_dir, "entry.txt")
     with open(target, "w", encoding="utf-8") as handle:
         handle.write(ENTRY)
-    print(ENTRY)
 
 
 if __name__ == "__main__":
